@@ -1,79 +1,143 @@
 
+/* ESTILOS GENERALES DE LA PAGINA*/
+
 body {
-    font-family: Arial;
-    background-color: #f0f3f5;
-    color: #333333;
-    margin: 0;
+    font-family: Arial; 
+    background-color: #f0f3f5; 
+    color: #333333; 
+    margin: 0; 
 }
+
+
+/* ENCABEZADO DE LA PAGINA */
 
 header {
-    background-color: #263f55;
-    color: white;
-    text-align: center;
-    padding: 30px;
+    background-color: #062139;
+    color: white; 
+    text-align: center; 
+    padding: 30px; 
 }
+
+
+/* MENU DE NAVEGACION */
 
 nav {
-    background-color: #426783;
-    text-align: center;
-    padding: 15px;
+    background-color: #426783; 
+    text-align: center; 
+    padding: 15px; 
 }
 
+/* Estilo de los enlaces del menú */
+
 nav a {
-    color: white;
-    text-decoration: none;
-    margin: 15px;
+    color: white; 
+    text-decoration: none; 
+    margin: 15px; 
     font-weight: bold;
 }
 
-section {
-    background-color: white;
-    margin: 30px;
-    padding: 25px;
+/* Efectos en los enlaces */
+
+nav a:hover {
+    background-color: #a1cbf0; 
+    color: white; 
+    padding: 10px; 
+    border-radius: 10px; 
 }
+
+
+/* SECCIONES Y CONTENIDO */
+
+section {
+    background-color: white; 
+    margin: 30px; 
+    padding: 25px; 
+}
+
+/* Títulos secundarios */
 
 h2 {
-    color: #315875;
+    color: #14476e; 
 }
+
+/* Párrafos */
 
 p {
-    font-size: 16px;
+    font-size: 16px; 
 }
+
+
+/* ENLACES GENERALES*/
 
 a {
-    color: #315875;
+    color: #052a47; 
 }
+
+
+/*  PIE DE PAGINA*/
 
 footer {
-    background-color: #263f55;
-    color: white;
-    text-align: center;
-    padding: 15px;
+    background-color: #263f55; 
+    color: white; 
+    text-align: center; 
+    padding: 15px; 
 }
-/* Galería de imágenes */
+
+
+/*GALERIA DE IMAGENES*/
+
+/* Tabla que organiza las imágenes */
 
 .galeria {
-    width: 90%;
-    margin: auto;
-    border-spacing: 15px;
+    width: 90%; 
+    margin: auto; 
+    border-spacing: 15px; 
 }
+
+/* Diseño de cada espacio de la galería */
 
 .galeria td {
-    background-color: white;
-    border: 2px solid #426783;
-    padding: 15px;
-    text-align: center;
-    width: 50%;
+    background-color: white; 
+    border: 2px solid #0a2235; 
+    padding: 15px; 
+    text-align: center; 
+    width: 50%; 
 }
+
+/* Tamaño de las imágenes */
 
 .galeria img {
-    width: 250px;
+    width: 700px; 
 }
+
+/* Títulos de las imágenes */
 
 .galeria h3 {
-    color: #315875;
+    color: #315875; 
 }
 
-.galeria p {
-    color: #333333;
+
+/* VIDEO CENTRADO */
+
+.video-centro {
+    text-align: center;
+    padding: 16px;
+}
+
+.video-centro video {
+    width: 40%;
+    max-height: 220px;
+    border: 3px solid #426783;
+    border-radius: 8px;
+}
+
+
+/* IMAGEN PRINCIPAL CENTRADA */
+
+.contenido-centro {
+    text-align: center;
+}
+
+.imagen-inicio {
+    width: 60%;
 }
